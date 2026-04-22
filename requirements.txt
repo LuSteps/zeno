@@ -1,0 +1,29 @@
+# langchain family
+langchain==0.3.13
+langchain-core==0.3.28
+langchain-community==0.3.13
+langchain-openai
+langchain-google-genai==2.0.5
+langchain-huggingface
+langgraph
+
+# google genai
+google-generativeai
+
+# document processing
+pypdf
+unstructured
+openpyxl
+docx2txt
+python-pptx
+python-magic
+
+requests
+beautifulsoup4
+
+faiss-cpu
+pinecone
+
+tavily-python
+
+pydantic==2.10.3

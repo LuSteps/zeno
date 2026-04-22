@@ -1,0 +1,30 @@
+[project]
+name = "zeno"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "docx2txt>=0.9",
+    "faiss-cpu>=1.13.2",
+    "fastapi[standard]>=0.136.0",
+    "google-generativeai>=0.8.6",
+    "ipykernel>=7.2.0",
+    "langchain==0.3.13",
+    "langchain-community==0.3.13",
+    "langchain-core==0.3.28",
+    "langchain-google-genai==2.0.5",
+    "langchain-huggingface>=0.1.2",
+    "langchain-openai>=0.2.14",
+    "langgraph>=0.5.4",
+    "openpyxl>=3.1.5",
+    "pinecone>=8.1.2",
+    "pydantic==2.10.3",
+    "pypdf>=6.10.2",
+    "python-magic>=0.4.27",
+    "python-pptx>=1.0.2",
+    "requests>=2.33.1",
+    "tavily-python>=0.7.23",
+    "unstructured>=0.22.22",
+]

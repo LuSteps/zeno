@@ -178,6 +178,7 @@ cython_debug/
 # Abstra
 # Abstra is an AI-powered process automation framework.
 # Ignore directories containing user credentials, local state, and settings.
+credentials.json
 # Learn more at https://abstra.io/docs
 .abstra/
 
